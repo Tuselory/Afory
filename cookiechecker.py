@@ -1,3 +1,6 @@
+
+# Cookie checker
+
 import os
 import sys
 import platform
